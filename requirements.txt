@@ -1,5 +1,6 @@
-torch
-torchvision
+keras
+tensorflow
+scikit-learn
 numpy
 pandas
 matplotlib
